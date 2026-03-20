@@ -1,7 +1,6 @@
 import pandas as pd
 
 
-# ---------------------------------------------------------
 # 1. Load raw datasets
 def load_raw_datasets():
 
@@ -22,10 +21,7 @@ def load_raw_datasets():
 
     return confirmed, deaths, recovered
 
-
-# ---------------------------------------------------------
 # 2. Reshape data (wide → long)
-# ---------------------------------------------------------
 def reshape_to_long(df, value_name):
 
     # Fix column name variations
